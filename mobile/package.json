@@ -1,0 +1,11 @@
+{
+  "name": "mobile",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "react-native": "^0.73.0"
+  },
+  "scripts": {
+    "start": "react-native start"
+  }
+}
